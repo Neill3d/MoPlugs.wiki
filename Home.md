@@ -10,3 +10,4 @@ Welcome to the MoPlugs wiki!
 * [[Camera Link Vis Tool]]
 * [[Compute Ball Toss Tool]]
 * [[Wheel Motion Tool]]
+* [[Textures Manager Tool]]
