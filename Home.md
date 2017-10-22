@@ -4,8 +4,7 @@ Welcome to the MoPlugs wiki!
 
 ## Plugins ##
 
-* [[Blendshape Toolkit]]
-* [[ProjTex Shader]]
+* [[Plugins Source Code]]
 
 ## Scripts ##
 
