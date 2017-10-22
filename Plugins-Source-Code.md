@@ -72,3 +72,8 @@ Code and project is inside MotionCodeLibrary folder in the repository.
 
  https://github.com/Tencent/rapidjson
  https://github.com/PaulWagener/Streetview-Explorer
+
+## Global roadmap ##
+
+- finish MoRenderer render conveyer
+- rewrite extended cubemap rendering to use new cubemap object
