@@ -1,3 +1,5 @@
+All projects I've developed in VS 2010 SP1.
+
 ## How to Install ##
 
 I have a very useful application to configurate motionbuilder startup paths for plugins and scripts - [ConfigApp](https://github.com/Neill3d/MoBu_ConfigApp)
@@ -9,13 +11,22 @@ Scripts startup folders are:
 - Startup
 - Startup_Physics (optional)
 
+## You should specify environment variables ##
+
+That will help projects to locate your OR SDK.
+
+For example, for motionbuilder 2014 the variable name is **ADSK_MOBU_2014_64**
+
+And variable value for a default motionbuilder installation path is this - C:\Program Files\Autodesk\MotionBuilder 2014
+
 ## Hardware requirenments ##
 
- I'm using many nvidia extensions, so to make the morenderer work properly, you should have nVidia card (with gpu chipset Kepler or later)
+Most of plugins are using nVidia oriented extensions, and it's better to use a video card on Kepler chipset or newer (for example, starting from GeForce family 6xx).
 
-## Source Code Project ##
-
- I'm using Visual Studio 2010 64bit for compiling the source code and libraries.
+- Composition Toolkit is based on OpenGL Compute Shaders (OpenGL 4.3)
+- GPU Particles shader is based on OpenGL Compute Shaders
+- Dynamic Masks Tool uses nVidia "NV_path_rendering" extension.
+- GPU Cache uses bindless textures extension.
 
 ### Dependencies ###
 
